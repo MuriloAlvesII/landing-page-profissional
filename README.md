@@ -4,11 +4,11 @@ Landing page profissional de Murilo Alves, estudante de Informática no IFRN (ca
 
 Atividade da disciplina Programação para Internet (Prof. Jeferson Queiroga).
 
-Página publicada: <!-- REVISAR: cole aqui o link da Vercel -->
+Página publicada: [https://Meu-Projeto-Dragon.Vercel.App](https://landing-page-profissional-jade.vercel.app/)
 
 # Imagens
 
-<!-- REVISAR: coloque aqui um print da página publicada, por exemplo ![Print da página](print.png) -->
+<img width="1917" height="833" alt="Captura de tela 2026-12-01 000121" src="https://github.com/user-attachments/assets/ad3d06a9-9a08-4cfa-a751-6cb3cb5c0783" />
 
 # Como Executa
 
