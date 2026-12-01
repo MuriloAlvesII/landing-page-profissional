@@ -1,0 +1,54 @@
+:root {
+  --bg: #14110d;
+  --bg-alt: #1c1813;
+  --cartao: #241f18;
+  --borda: #3a3226;
+  --texto: #d8cfc0;
+  --titulo: #f5ecdc;
+  --destaque: #e0a640;
+  --destaque-escuro: #14110d;
+
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1, h2, h3 {
+  color: var(--titulo);
+  line-height: 1.2;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--destaque);
+}
